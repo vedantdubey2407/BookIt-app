@@ -6,12 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-  "lint": "eslint",
-  "db:seed": "ts-node scripts/seed.ts"
+    "lint": "eslint",
+    "db:seed": "ts-node scripts/seed.ts"
   },
   "dependencies": {
     "mongoose": "^8.19.2",
-    "next": "16.0.0",
+    "next": "16.0.10",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
